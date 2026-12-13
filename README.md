@@ -1,2 +1,3 @@
-# biological-structure-birdnet-errors
-Data, analytical code, and reproducible workflows for investigating the biological structure of BirdNET classification errors in the Brazilian Caatinga.
+# Biological structure of BirdNET classification errors: Implications for ecological observation models
+
+This repository contains the data, analytical scripts, and supplementary outputs supporting the manuscript entitled *Biological structure of BirdNET classification errors: Implications for ecological observation models*.
