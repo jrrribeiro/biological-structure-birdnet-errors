@@ -1,0 +1,7 @@
+*.R text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+data/** -text
+data/**/*.mp3 filter=lfs diff=lfs merge=lfs -text
+data/**/*.zip filter=lfs diff=lfs merge=lfs -text
+data/01_validation/birdnet_detections_original.csv filter=lfs diff=lfs merge=lfs -text

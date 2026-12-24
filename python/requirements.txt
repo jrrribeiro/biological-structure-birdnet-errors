@@ -1,0 +1,5 @@
+# Reference environment: CPython 3.11.16; FFmpeg must also be on PATH.
+perch-hoplite[tf]==1.0.2
+tensorflow==2.21.0
+numpy==2.4.6
+pandas==2.3.3

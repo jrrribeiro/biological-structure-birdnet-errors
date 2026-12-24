@@ -1,0 +1,1 @@
+Coordinates transcribed programmatically from Table S1, pages 33–34 of Supplementary Files.pdf supplied by the author on 2026-11-19. All 50 rows are retained, including five ARU failures. The PDF SHA-256 is ffd1db26f0ad68a6989a91c99668c700d4a9b8002791f87ebaeb471e659879fe.

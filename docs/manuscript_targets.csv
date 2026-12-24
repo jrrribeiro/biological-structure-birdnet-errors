@@ -1,0 +1,164 @@
+section,claim,file,filter,column,expected,tolerance
+Main 3.1,Main 3.1: target_species,01_validation_and_calibration/ct90_summary.csv,,target_species,150,0
+Main 3.1,Main 3.1: binary_records,01_validation_and_calibration/ct90_summary.csv,,binary_records,8189,0
+Main 3.1,Main 3.1: ct90_estimable,01_validation_and_calibration/ct90_summary.csv,,ct90_estimable,68,0
+Main 3.1,Main 3.1: ct90_below_sampled_range,01_validation_and_calibration/ct90_summary.csv,,ct90_below_sampled_range,2,0
+Main 3.1,Main 3.1: ct90_above_one,01_validation_and_calibration/ct90_summary.csv,,ct90_above_one,7,0
+Main 3.1,Main 3.1: nonpositive_slope,01_validation_and_calibration/ct90_summary.csv,,nonpositive_slope,21,0
+Main 3.1,Main 3.1: true_positive_only,01_validation_and_calibration/ct90_summary.csv,,true_positive_only,52,0
+Main 3.1,Main 3.1: plotted_logistic_regressions,01_validation_and_calibration/ct90_summary.csv,,plotted_logistic_regressions,98,0
+Main 3.1,Main 3.1: correction_only_confirmed_species,01_validation_and_calibration/ct90_summary.csv,,correction_only_confirmed_species,17,0
+Main 3.1,Main 3.1: binary_validation_records,02_error_architecture/error_structure_summary.csv,,binary_validation_records,8189,0
+Main 3.1,Main 3.1: true_positives,02_error_architecture/error_structure_summary.csv,,true_positives,5929,0
+Main 3.1,Main 3.1: false_positives_environmental_noise,02_error_architecture/error_structure_summary.csv,,false_positives_environmental_noise,410,0
+Main 3.1,Main 3.1: false_positives_taxonomic_confusion,02_error_architecture/error_structure_summary.csv,,false_positives_taxonomic_confusion,1850,0
+Main 3.1,Main 3.1: uncertain_records,02_error_architecture/error_structure_summary.csv,,uncertain_records,162,0
+Main 3.1,Main 3.1: validated_taxa,02_error_architecture/error_structure_summary.csv,,validated_taxa,286,0
+Main 3.1,Main 3.1: taxa_with_true_positive,02_error_architecture/error_structure_summary.csv,,taxa_with_true_positive,150,0
+Main 3.1,Main 3.1: ct90_raw,01_validation_and_calibration/ct90_by_species.csv,predicted_species=Todirostrum cinereum,ct90_raw,0.261,0.0005
+Main 3.1,Main 3.1: ct90_raw,01_validation_and_calibration/ct90_by_species.csv,predicted_species=Myiophobus fasciatus,ct90_raw,0.994,0.0005
+Main 3.1,Main 3.1: ct90_raw,01_validation_and_calibration/ct90_by_species.csv,predicted_species=Serpophaga subcristata,ct90_raw,0.619,0.0005
+Main 3.1,Main 3.1: ct90_raw,01_validation_and_calibration/ct90_by_species.csv,predicted_species=Falco femoralis,ct90_raw,0.831,0.0005
+Main 3.1,Main 3.1: ct90_raw,01_validation_and_calibration/ct90_by_species.csv,predicted_species=Zenaida auriculata,ct90_raw,0.878,0.0005
+Main 3.1,Main 3.1: ct90_raw,01_validation_and_calibration/ct90_by_species.csv,predicted_species=Hemitriccus margaritaceiventer,ct90_raw,0.126,0.0005
+Main 3.1,Main 3.1: ct90_raw,01_validation_and_calibration/ct90_by_species.csv,predicted_species=Megaxenops parnaguae,ct90_raw,0.227,0.0005
+Supplement 3.1,Supplement 3.1: estimable_species,01_validation_and_calibration/ct90_bootstrap_overall_summary.csv,,estimable_species,68,0
+Supplement 3.1,Supplement 3.1: median_bootstrap_probability_within_range,01_validation_and_calibration/ct90_bootstrap_overall_summary.csv,,median_bootstrap_probability_within_range,0.897,0.0005
+Supplement 3.1,Supplement 3.1: species_with_ci_outside_sampled_range,01_validation_and_calibration/ct90_bootstrap_overall_summary.csv,,species_with_ci_outside_sampled_range,26,0
+Supplement 3.1,Supplement 3.1: species_with_bootstrap_within_range_at_least_90_percent,01_validation_and_calibration/ct90_bootstrap_overall_summary.csv,,species_with_bootstrap_within_range_at_least_90_percent,34,0
+Main 3.2 / S3,Main 3.2 / S3: n_species,03_vocal_traits_and_ct90/ct90_raven_traits/ct90_four_trait_model_coefficients.csv,model=All CT90-estimable species|predictor=note_rate_hz,n_species,68,0
+Main 3.2 / S3,Main 3.2 / S3: estimate,03_vocal_traits_and_ct90/ct90_raven_traits/ct90_four_trait_model_coefficients.csv,model=All CT90-estimable species|predictor=note_rate_hz,estimate,-0.312,0.0005
+Main 3.2 / S3,Main 3.2 / S3: lower_95,03_vocal_traits_and_ct90/ct90_raven_traits/ct90_four_trait_model_coefficients.csv,model=All CT90-estimable species|predictor=note_rate_hz,lower_95,-0.53,0.0005
+Main 3.2 / S3,Main 3.2 / S3: upper_95,03_vocal_traits_and_ct90/ct90_raven_traits/ct90_four_trait_model_coefficients.csv,model=All CT90-estimable species|predictor=note_rate_hz,upper_95,-0.094,0.0005
+Main 3.2 / S3,Main 3.2 / S3: p_value_fdr,03_vocal_traits_and_ct90/ct90_raven_traits/ct90_four_trait_model_coefficients.csv,model=All CT90-estimable species|predictor=note_rate_hz,p_value_fdr,0.02,0.0005
+Main 3.2,Main 3.2: pseudo_r2,03_vocal_traits_and_ct90/ct90_raven_traits/ct90_four_trait_model_summary.csv,model=All CT90-estimable species,pseudo_r2,0.092,0.0005
+Main 3.2 / S3,Main 3.2 / S3: n_species,03_vocal_traits_and_ct90/ct90_raven_traits/ct90_four_trait_model_coefficients.csv,model=Three-recording sensitivity|predictor=note_rate_hz,n_species,64,0
+Main 3.2 / S3,Main 3.2 / S3: estimate,03_vocal_traits_and_ct90/ct90_raven_traits/ct90_four_trait_model_coefficients.csv,model=Three-recording sensitivity|predictor=note_rate_hz,estimate,-0.295,0.0005
+Main 3.2 / S3,Main 3.2 / S3: lower_95,03_vocal_traits_and_ct90/ct90_raven_traits/ct90_four_trait_model_coefficients.csv,model=Three-recording sensitivity|predictor=note_rate_hz,lower_95,-0.514,0.0005
+Main 3.2 / S3,Main 3.2 / S3: upper_95,03_vocal_traits_and_ct90/ct90_raven_traits/ct90_four_trait_model_coefficients.csv,model=Three-recording sensitivity|predictor=note_rate_hz,upper_95,-0.077,0.0005
+Main 3.2 / S3,Main 3.2 / S3: p_value_fdr,03_vocal_traits_and_ct90/ct90_raven_traits/ct90_four_trait_model_coefficients.csv,model=Three-recording sensitivity|predictor=note_rate_hz,p_value_fdr,0.032,0.0005
+Main 3.2,Main 3.2: pseudo_r2,03_vocal_traits_and_ct90/ct90_raven_traits/ct90_four_trait_model_summary.csv,model=Three-recording sensitivity,pseudo_r2,0.088,0.0005
+Supplement 3.2 / S4,Supplement 3.2 / S4: fitted_models,03_vocal_traits_and_ct90/ct90_raven_traits/ct90_two_stage_stratified_bootstrap_coefficient_summary.csv,predictor=note_rate_hz,fitted_models,1000,0
+Supplement 3.2 / S4,Supplement 3.2 / S4: median_estimate,03_vocal_traits_and_ct90/ct90_raven_traits/ct90_two_stage_stratified_bootstrap_coefficient_summary.csv,predictor=note_rate_hz,median_estimate,-0.181,0.0005
+Supplement 3.2 / S4,Supplement 3.2 / S4: ci_lower,03_vocal_traits_and_ct90/ct90_raven_traits/ct90_two_stage_stratified_bootstrap_coefficient_summary.csv,predictor=note_rate_hz,ci_lower,-0.323,0.0005
+Supplement 3.2 / S4,Supplement 3.2 / S4: ci_upper,03_vocal_traits_and_ct90/ct90_raven_traits/ct90_two_stage_stratified_bootstrap_coefficient_summary.csv,predictor=note_rate_hz,ci_upper,-0.067,0.0005
+Supplement 3.2 / S4,Supplement 3.2 / S4: probability_negative,03_vocal_traits_and_ct90/ct90_raven_traits/ct90_two_stage_stratified_bootstrap_coefficient_summary.csv,predictor=note_rate_hz,probability_negative,0.997,0.0005
+Supplement 3.2,Supplement 3.2: total_replicates,03_vocal_traits_and_ct90/ct90_raven_traits/ct90_two_stage_stratified_bootstrap_overall_summary.csv,,total_replicates,1000,0
+Supplement 3.2,Supplement 3.2: median_n_species,03_vocal_traits_and_ct90/ct90_raven_traits/ct90_two_stage_stratified_bootstrap_overall_summary.csv,,median_n_species,57,0
+Supplement 3.2,Supplement 3.2: min_n_species,03_vocal_traits_and_ct90/ct90_raven_traits/ct90_two_stage_stratified_bootstrap_overall_summary.csv,,min_n_species,46,0
+Supplement 3.2,Supplement 3.2: max_n_species,03_vocal_traits_and_ct90/ct90_raven_traits/ct90_two_stage_stratified_bootstrap_overall_summary.csv,,max_n_species,65,0
+Supplement 3.2 / S5,Supplement 3.2 / S5: variance_explained,04_acoustic_space/acoustic_space/acoustic_space_pca_variance.csv,component=PC1,variance_explained,0.438,0.0005
+Supplement 3.2 / S5,Supplement 3.2 / S5: variance_explained,04_acoustic_space/acoustic_space/acoustic_space_pca_variance.csv,component=PC2,variance_explained,0.23,0.0005
+Main 3.3 / Figure 6A,Main 3.3 / Figure 6A: observed_mean_cosine_distance,05_acoustic_confusion/perch_fp_tc/fp_tc_perch_source_point_null_results.csv,statistic=Unique FP-TC pairs,observed_mean_cosine_distance,0.645,0.0005
+Main 3.3 / Figure 6A,Main 3.3 / Figure 6A: null_mean,05_acoustic_confusion/perch_fp_tc/fp_tc_perch_source_point_null_results.csv,statistic=Unique FP-TC pairs,null_mean,0.728,0.0005
+Main 3.3 / Figure 6A,Main 3.3 / Figure 6A: n_observed_pairs,05_acoustic_confusion/perch_fp_tc/fp_tc_perch_source_point_null_results.csv,statistic=Unique FP-TC pairs,n_observed_pairs,335,0
+Main 3.3 / Figure 6A,Main 3.3 / Figure 6A: n_points,05_acoustic_confusion/perch_fp_tc/fp_tc_perch_source_point_null_results.csv,statistic=Unique FP-TC pairs,n_points,45,0
+Main 3.3 / Figure 6A,Main 3.3 / Figure 6A: n_permutations,05_acoustic_confusion/perch_fp_tc/fp_tc_perch_source_point_null_results.csv,statistic=Unique FP-TC pairs,n_permutations,10000,0
+Supplement 3.3 / S6,Supplement 3.3 / S6: median,05_acoustic_confusion/perch_fp_tc/fp_tc_perch_reference_bootstrap_summary.csv,statistic=difference,median,-0.0756,5e-05
+Supplement 3.3 / S6,Supplement 3.3 / S6: ci_lower,05_acoustic_confusion/perch_fp_tc/fp_tc_perch_reference_bootstrap_summary.csv,statistic=difference,ci_lower,-0.0841,5e-05
+Supplement 3.3 / S6,Supplement 3.3 / S6: ci_upper,05_acoustic_confusion/perch_fp_tc/fp_tc_perch_reference_bootstrap_summary.csv,statistic=difference,ci_upper,-0.0661,5e-05
+Supplement 3.3 / S6,Supplement 3.3 / S6: n_bootstrap,05_acoustic_confusion/perch_fp_tc/fp_tc_perch_reference_bootstrap_summary.csv,statistic=difference,n_bootstrap,2000,0
+Supplement 3.3 / S6,Supplement 3.3 / S6: median,05_acoustic_confusion/perch_fp_tc/fp_tc_perch_reference_bootstrap_summary.csv,statistic=weighted_difference,median,-0.0823,5e-05
+Supplement 3.3 / S6,Supplement 3.3 / S6: ci_lower,05_acoustic_confusion/perch_fp_tc/fp_tc_perch_reference_bootstrap_summary.csv,statistic=weighted_difference,ci_lower,-0.0926,5e-05
+Supplement 3.3 / S6,Supplement 3.3 / S6: ci_upper,05_acoustic_confusion/perch_fp_tc/fp_tc_perch_reference_bootstrap_summary.csv,statistic=weighted_difference,ci_upper,-0.0712,5e-05
+Supplement 3.3 / S6,Supplement 3.3 / S6: n_bootstrap,05_acoustic_confusion/perch_fp_tc/fp_tc_perch_reference_bootstrap_summary.csv,statistic=weighted_difference,n_bootstrap,2000,0
+Main 3.3 / Figure 6B,Main 3.3 / Figure 6B: median_observed_distance,06_phylogeny_and_joint_choice/phylogenetic_fp_tc/fp_tc_phylogenetic_source_point_summary.csv,statistic=unique_pairs,median_observed_distance,99.12,0.005
+Main 3.3 / Figure 6B,Main 3.3 / Figure 6B: median_null_distance,06_phylogeny_and_joint_choice/phylogenetic_fp_tc/fp_tc_phylogenetic_source_point_summary.csv,statistic=unique_pairs,median_null_distance,133.92,0.005
+Main 3.3 / Figure 6B,Main 3.3 / Figure 6B: median_effect,06_phylogeny_and_joint_choice/phylogenetic_fp_tc/fp_tc_phylogenetic_source_point_summary.csv,statistic=unique_pairs,median_effect,-34.88,0.005
+Main 3.3 / Figure 6B,Main 3.3 / Figure 6B: effect_ci_lower,06_phylogeny_and_joint_choice/phylogenetic_fp_tc/fp_tc_phylogenetic_source_point_summary.csv,statistic=unique_pairs,effect_ci_lower,-39.25,0.005
+Main 3.3 / Figure 6B,Main 3.3 / Figure 6B: effect_ci_upper,06_phylogeny_and_joint_choice/phylogenetic_fp_tc/fp_tc_phylogenetic_source_point_summary.csv,statistic=unique_pairs,effect_ci_upper,-31.27,0.005
+Main 3.3 / Figure 6B,Main 3.3 / Figure 6B: n_eligible_pairs,06_phylogeny_and_joint_choice/phylogenetic_fp_tc/fp_tc_phylogenetic_source_point_summary.csv,statistic=unique_pairs,n_eligible_pairs,335,0
+Main 3.3 / Figure 6B,Main 3.3 / Figure 6B: n_source_points,06_phylogeny_and_joint_choice/phylogenetic_fp_tc/fp_tc_phylogenetic_source_point_summary.csv,statistic=unique_pairs,n_source_points,45,0
+Main 3.3 / Figure 6B,Main 3.3 / Figure 6B: n_validated_fp_tc_events,06_phylogeny_and_joint_choice/phylogenetic_fp_tc/fp_tc_phylogenetic_source_point_summary.csv,statistic=unique_pairs,n_validated_fp_tc_events,520,0
+Main 3.3 / Figure 6B,Main 3.3 / Figure 6B: n_trees,06_phylogeny_and_joint_choice/phylogenetic_fp_tc/fp_tc_phylogenetic_source_point_summary.csv,statistic=unique_pairs,n_trees,1000,0
+Main 3.4 / Figure 7A,Main 3.4 / Figure 7A: median_estimate,06_phylogeny_and_joint_choice/phylogenetic_fp_tc/fp_tc_joint_choice_model_coefficient_summary.csv,model=joint|term=acoustic_distance_z,median_estimate,-1.014,0.0005
+Main 3.4 / Figure 7A,Main 3.4 / Figure 7A: median_odds_ratio,06_phylogeny_and_joint_choice/phylogenetic_fp_tc/fp_tc_joint_choice_model_coefficient_summary.csv,model=joint|term=acoustic_distance_z,median_odds_ratio,0.363,0.0005
+Main 3.4 / Figure 7A,Main 3.4 / Figure 7A: median_estimate,06_phylogeny_and_joint_choice/phylogenetic_fp_tc/fp_tc_joint_choice_model_coefficient_summary.csv,model=joint|term=phylogenetic_distance_z,median_estimate,-0.458,0.0005
+Main 3.4 / Figure 7A,Main 3.4 / Figure 7A: median_odds_ratio,06_phylogeny_and_joint_choice/phylogenetic_fp_tc/fp_tc_joint_choice_model_coefficient_summary.csv,model=joint|term=phylogenetic_distance_z,median_odds_ratio,0.633,0.0005
+Main 3.4 / Figure 7B,Main 3.4 / Figure 7B: estimate,05_acoustic_confusion/raven_fp_tc/raven_choice_model_coefficients.csv,model=Perch + Raven four-trait model|term=acoustic_distance_z,estimate,-0.971,0.0005
+Main 3.4 / Figure 7B,Main 3.4 / Figure 7B: odds_ratio,05_acoustic_confusion/raven_fp_tc/raven_choice_model_coefficients.csv,model=Perch + Raven four-trait model|term=acoustic_distance_z,odds_ratio,0.379,0.0005
+Main 3.4 / Figure 7B,Main 3.4 / Figure 7B: estimate,05_acoustic_confusion/raven_fp_tc/raven_choice_model_coefficients.csv,model=Perch + Raven four-trait model|term=delta_f_min_z,estimate,-0.435,0.0005
+Main 3.4 / Figure 7B,Main 3.4 / Figure 7B: odds_ratio,05_acoustic_confusion/raven_fp_tc/raven_choice_model_coefficients.csv,model=Perch + Raven four-trait model|term=delta_f_min_z,odds_ratio,0.647,0.0005
+Main 3.4 / Figure 7B,Main 3.4 / Figure 7B: estimate,05_acoustic_confusion/raven_fp_tc/raven_choice_model_coefficients.csv,model=Perch + Raven four-trait model|term=delta_bandwidth_z,estimate,-0.642,0.0005
+Main 3.4 / Figure 7B,Main 3.4 / Figure 7B: odds_ratio,05_acoustic_confusion/raven_fp_tc/raven_choice_model_coefficients.csv,model=Perch + Raven four-trait model|term=delta_bandwidth_z,odds_ratio,0.526,0.0005
+Main 3.4 / Figure 7B,Main 3.4 / Figure 7B: estimate,05_acoustic_confusion/raven_fp_tc/raven_choice_model_coefficients.csv,model=Perch + Raven four-trait model|term=delta_duration_z,estimate,-0.042,0.0005
+Main 3.4 / Figure 7B,Main 3.4 / Figure 7B: odds_ratio,05_acoustic_confusion/raven_fp_tc/raven_choice_model_coefficients.csv,model=Perch + Raven four-trait model|term=delta_duration_z,odds_ratio,0.959,0.0005
+Main 3.4 / Figure 7B,Main 3.4 / Figure 7B: estimate,05_acoustic_confusion/raven_fp_tc/raven_choice_model_coefficients.csv,model=Perch + Raven four-trait model|term=delta_note_rate_z,estimate,-0.14,0.0005
+Main 3.4 / Figure 7B,Main 3.4 / Figure 7B: odds_ratio,05_acoustic_confusion/raven_fp_tc/raven_choice_model_coefficients.csv,model=Perch + Raven four-trait model|term=delta_note_rate_z,odds_ratio,0.869,0.0005
+Main 3.4,Main 3.4: likelihood_ratio,05_acoustic_confusion/raven_fp_tc/raven_choice_model_likelihood_tests.csv,comparison=Raven traits added to Perch,likelihood_ratio,104.22,0.005
+Main 3.4,Main 3.4: df,05_acoustic_confusion/raven_fp_tc/raven_choice_model_likelihood_tests.csv,comparison=Raven traits added to Perch,df,4,0
+Supplement 3.4 / S7,Supplement 3.4 / S7: n_strata,05_acoustic_confusion/raven_fp_tc/raven_choice_model_leave_one_predicted_species_out_performance.csv,model=Raven,n_strata,335,0
+Supplement 3.4 / S7,Supplement 3.4 / S7: mean_negative_log_probability,05_acoustic_confusion/raven_fp_tc/raven_choice_model_leave_one_predicted_species_out_performance.csv,model=Raven,mean_negative_log_probability,3.049,0.0005
+Supplement 3.4 / S7,Supplement 3.4 / S7: top1_accuracy,05_acoustic_confusion/raven_fp_tc/raven_choice_model_leave_one_predicted_species_out_performance.csv,model=Raven,top1_accuracy,0.191,0.0005
+Supplement 3.4 / S7,Supplement 3.4 / S7: n_strata,05_acoustic_confusion/raven_fp_tc/raven_choice_model_leave_one_predicted_species_out_performance.csv,model=Perch,n_strata,335,0
+Supplement 3.4 / S7,Supplement 3.4 / S7: mean_negative_log_probability,05_acoustic_confusion/raven_fp_tc/raven_choice_model_leave_one_predicted_species_out_performance.csv,model=Perch,mean_negative_log_probability,2.84,0.0005
+Supplement 3.4 / S7,Supplement 3.4 / S7: top1_accuracy,05_acoustic_confusion/raven_fp_tc/raven_choice_model_leave_one_predicted_species_out_performance.csv,model=Perch,top1_accuracy,0.328,0.0005
+Supplement 3.4 / S7,Supplement 3.4 / S7: n_strata,05_acoustic_confusion/raven_fp_tc/raven_choice_model_leave_one_predicted_species_out_performance.csv,model=Perch + Raven,n_strata,335,0
+Supplement 3.4 / S7,Supplement 3.4 / S7: mean_negative_log_probability,05_acoustic_confusion/raven_fp_tc/raven_choice_model_leave_one_predicted_species_out_performance.csv,model=Perch + Raven,mean_negative_log_probability,2.728,0.0005
+Supplement 3.4 / S7,Supplement 3.4 / S7: top1_accuracy,05_acoustic_confusion/raven_fp_tc/raven_choice_model_leave_one_predicted_species_out_performance.csv,model=Perch + Raven,top1_accuracy,0.328,0.0005
+Main/Supplement 3.5 / S5B,Main/Supplement 3.5 / S5B: n_pairs,07_interpretability_boundary/perch_raven_phylogeny_decoding/derived/primary_decoder_leave_one_species_out_performance.csv,model=null,n_pairs,13861,0
+Main/Supplement 3.5 / S5B,Main/Supplement 3.5 / S5B: predictive_r2,07_interpretability_boundary/perch_raven_phylogeny_decoding/derived/primary_decoder_leave_one_species_out_performance.csv,model=null,predictive_r2,-0.008,0.0005
+Main/Supplement 3.5 / S5B,Main/Supplement 3.5 / S5B: rmse,07_interpretability_boundary/perch_raven_phylogeny_decoding/derived/primary_decoder_leave_one_species_out_performance.csv,model=null,rmse,0.079,0.0005
+Main/Supplement 3.5 / S5B,Main/Supplement 3.5 / S5B: mae,07_interpretability_boundary/perch_raven_phylogeny_decoding/derived/primary_decoder_leave_one_species_out_performance.csv,model=null,mae,0.064,0.0005
+Main/Supplement 3.5 / S5B,Main/Supplement 3.5 / S5B: n_pairs,07_interpretability_boundary/perch_raven_phylogeny_decoding/derived/primary_decoder_leave_one_species_out_performance.csv,model=raven,n_pairs,13861,0
+Main/Supplement 3.5 / S5B,Main/Supplement 3.5 / S5B: predictive_r2,07_interpretability_boundary/perch_raven_phylogeny_decoding/derived/primary_decoder_leave_one_species_out_performance.csv,model=raven,predictive_r2,0.076,0.0005
+Main/Supplement 3.5 / S5B,Main/Supplement 3.5 / S5B: rmse,07_interpretability_boundary/perch_raven_phylogeny_decoding/derived/primary_decoder_leave_one_species_out_performance.csv,model=raven,rmse,0.075,0.0005
+Main/Supplement 3.5 / S5B,Main/Supplement 3.5 / S5B: mae,07_interpretability_boundary/perch_raven_phylogeny_decoding/derived/primary_decoder_leave_one_species_out_performance.csv,model=raven,mae,0.061,0.0005
+Main/Supplement 3.5 / S5B,Main/Supplement 3.5 / S5B: n_pairs,07_interpretability_boundary/perch_raven_phylogeny_decoding/derived/primary_decoder_leave_one_species_out_performance.csv,model=phylogeny,n_pairs,13861,0
+Main/Supplement 3.5 / S5B,Main/Supplement 3.5 / S5B: predictive_r2,07_interpretability_boundary/perch_raven_phylogeny_decoding/derived/primary_decoder_leave_one_species_out_performance.csv,model=phylogeny,predictive_r2,0.108,0.0005
+Main/Supplement 3.5 / S5B,Main/Supplement 3.5 / S5B: rmse,07_interpretability_boundary/perch_raven_phylogeny_decoding/derived/primary_decoder_leave_one_species_out_performance.csv,model=phylogeny,rmse,0.074,0.0005
+Main/Supplement 3.5 / S5B,Main/Supplement 3.5 / S5B: mae,07_interpretability_boundary/perch_raven_phylogeny_decoding/derived/primary_decoder_leave_one_species_out_performance.csv,model=phylogeny,mae,0.06,0.0005
+Main/Supplement 3.5 / S5B,Main/Supplement 3.5 / S5B: n_pairs,07_interpretability_boundary/perch_raven_phylogeny_decoding/derived/primary_decoder_leave_one_species_out_performance.csv,model=joint,n_pairs,13861,0
+Main/Supplement 3.5 / S5B,Main/Supplement 3.5 / S5B: predictive_r2,07_interpretability_boundary/perch_raven_phylogeny_decoding/derived/primary_decoder_leave_one_species_out_performance.csv,model=joint,predictive_r2,0.167,0.0005
+Main/Supplement 3.5 / S5B,Main/Supplement 3.5 / S5B: rmse,07_interpretability_boundary/perch_raven_phylogeny_decoding/derived/primary_decoder_leave_one_species_out_performance.csv,model=joint,rmse,0.072,0.0005
+Main/Supplement 3.5 / S5B,Main/Supplement 3.5 / S5B: mae,07_interpretability_boundary/perch_raven_phylogeny_decoding/derived/primary_decoder_leave_one_species_out_performance.csv,model=joint,mae,0.057,0.0005
+Table S4B,Table S4B: represented_predicted_taxa,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_sample_sizes.csv,scenario=primary,represented_predicted_taxa,87,0
+Table S4B,Table S4B: choice_sets,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_sample_sizes.csv,scenario=primary,choice_sets,335,0
+Table S4B,Table S4B: fp_tc_events,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_sample_sizes.csv,scenario=primary,fp_tc_events,520,0
+Table S4B / Figure S8,Table S4B / Figure S8: beta,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_coefficient_summary.csv,scenario=primary|model=joint|term=acoustic_distance_z,beta,-1.014,0.0005
+Table S4B / Figure S8,Table S4B / Figure S8: beta_lower,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_coefficient_summary.csv,scenario=primary|model=joint|term=acoustic_distance_z,beta_lower,-1.028,0.0005
+Table S4B / Figure S8,Table S4B / Figure S8: beta_upper,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_coefficient_summary.csv,scenario=primary|model=joint|term=acoustic_distance_z,beta_upper,-1.002,0.0005
+Table S4B / Figure S8,Table S4B / Figure S8: odds_ratio,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_coefficient_summary.csv,scenario=primary|model=joint|term=acoustic_distance_z,odds_ratio,0.363,0.0005
+Table S4B / Figure S8,Table S4B / Figure S8: beta,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_coefficient_summary.csv,scenario=primary|model=joint|term=phylogenetic_distance_z,beta,-0.458,0.0005
+Table S4B / Figure S8,Table S4B / Figure S8: beta_lower,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_coefficient_summary.csv,scenario=primary|model=joint|term=phylogenetic_distance_z,beta_lower,-0.522,0.0005
+Table S4B / Figure S8,Table S4B / Figure S8: beta_upper,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_coefficient_summary.csv,scenario=primary|model=joint|term=phylogenetic_distance_z,beta_upper,-0.408,0.0005
+Table S4B / Figure S8,Table S4B / Figure S8: odds_ratio,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_coefficient_summary.csv,scenario=primary|model=joint|term=phylogenetic_distance_z,odds_ratio,0.633,0.0005
+Table S4B,Table S4B: represented_predicted_taxa,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_sample_sizes.csv,scenario=no_tp_only,represented_predicted_taxa,31,0
+Table S4B,Table S4B: choice_sets,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_sample_sizes.csv,scenario=no_tp_only,choice_sets,130,0
+Table S4B,Table S4B: fp_tc_events,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_sample_sizes.csv,scenario=no_tp_only,fp_tc_events,308,0
+Table S4B / Figure S8,Table S4B / Figure S8: beta,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_coefficient_summary.csv,scenario=no_tp_only|model=joint|term=acoustic_distance_z,beta,-0.895,0.0005
+Table S4B / Figure S8,Table S4B / Figure S8: beta_lower,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_coefficient_summary.csv,scenario=no_tp_only|model=joint|term=acoustic_distance_z,beta_lower,-0.916,0.0005
+Table S4B / Figure S8,Table S4B / Figure S8: beta_upper,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_coefficient_summary.csv,scenario=no_tp_only|model=joint|term=acoustic_distance_z,beta_upper,-0.875,0.0005
+Table S4B / Figure S8,Table S4B / Figure S8: odds_ratio,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_coefficient_summary.csv,scenario=no_tp_only|model=joint|term=acoustic_distance_z,odds_ratio,0.408,0.0005
+Table S4B / Figure S8,Table S4B / Figure S8: beta,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_coefficient_summary.csv,scenario=no_tp_only|model=joint|term=phylogenetic_distance_z,beta,-0.539,0.0005
+Table S4B / Figure S8,Table S4B / Figure S8: beta_lower,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_coefficient_summary.csv,scenario=no_tp_only|model=joint|term=phylogenetic_distance_z,beta_lower,-0.581,0.0005
+Table S4B / Figure S8,Table S4B / Figure S8: beta_upper,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_coefficient_summary.csv,scenario=no_tp_only|model=joint|term=phylogenetic_distance_z,beta_upper,-0.502,0.0005
+Table S4B / Figure S8,Table S4B / Figure S8: odds_ratio,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_coefficient_summary.csv,scenario=no_tp_only|model=joint|term=phylogenetic_distance_z,odds_ratio,0.583,0.0005
+Table S4B,Table S4B: represented_predicted_taxa,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_sample_sizes.csv,scenario=expanded,represented_predicted_taxa,118,0
+Table S4B,Table S4B: choice_sets,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_sample_sizes.csv,scenario=expanded,choice_sets,465,0
+Table S4B,Table S4B: fp_tc_events,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_sample_sizes.csv,scenario=expanded,fp_tc_events,828,0
+Table S4B / Figure S8,Table S4B / Figure S8: beta,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_coefficient_summary.csv,scenario=expanded|model=joint|term=acoustic_distance_z,beta,-0.99,0.0005
+Table S4B / Figure S8,Table S4B / Figure S8: beta_lower,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_coefficient_summary.csv,scenario=expanded|model=joint|term=acoustic_distance_z,beta_lower,-1.002,0.0005
+Table S4B / Figure S8,Table S4B / Figure S8: beta_upper,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_coefficient_summary.csv,scenario=expanded|model=joint|term=acoustic_distance_z,beta_upper,-0.978,0.0005
+Table S4B / Figure S8,Table S4B / Figure S8: odds_ratio,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_coefficient_summary.csv,scenario=expanded|model=joint|term=acoustic_distance_z,odds_ratio,0.372,0.0005
+Table S4B / Figure S8,Table S4B / Figure S8: beta,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_coefficient_summary.csv,scenario=expanded|model=joint|term=phylogenetic_distance_z,beta,-0.479,0.0005
+Table S4B / Figure S8,Table S4B / Figure S8: beta_lower,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_coefficient_summary.csv,scenario=expanded|model=joint|term=phylogenetic_distance_z,beta_lower,-0.536,0.0005
+Table S4B / Figure S8,Table S4B / Figure S8: beta_upper,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_coefficient_summary.csv,scenario=expanded|model=joint|term=phylogenetic_distance_z,beta_upper,-0.434,0.0005
+Table S4B / Figure S8,Table S4B / Figure S8: odds_ratio,06_phylogeny_and_joint_choice/no_tp_external_sensitivity/no_tp_sensitivity_coefficient_summary.csv,scenario=expanded|model=joint|term=phylogenetic_distance_z,odds_ratio,0.619,0.0005
+Table S3B,Table S3B: n_species,03_vocal_traits_and_ct90/ct90_sensitivity/Table_S05_note_rate_sensitivity.csv,scenario=Inverse-inclusion-weighted CT90,n_species,62,0
+Table S3B,Table S3B: estimate,03_vocal_traits_and_ct90/ct90_sensitivity/Table_S05_note_rate_sensitivity.csv,scenario=Inverse-inclusion-weighted CT90,estimate,-0.322,0.0005
+Table S3B,Table S3B: lower,03_vocal_traits_and_ct90/ct90_sensitivity/Table_S05_note_rate_sensitivity.csv,scenario=Inverse-inclusion-weighted CT90,lower,-0.555,0.0005
+Table S3B,Table S3B: upper,03_vocal_traits_and_ct90/ct90_sensitivity/Table_S05_note_rate_sensitivity.csv,scenario=Inverse-inclusion-weighted CT90,upper,-0.09,0.0005
+Table S3B,Table S3B: robustness_value,03_vocal_traits_and_ct90/ct90_sensitivity/Table_S05_note_rate_sensitivity.csv,scenario=Inverse-inclusion-weighted CT90,robustness_value,0.026,0.0005
+Table S3B,Table S3B: n_species,03_vocal_traits_and_ct90/ct90_sensitivity/Table_S05_note_rate_sensitivity.csv,scenario=Source-file cluster bootstrap,n_species,54,0
+Table S3B,Table S3B: estimate,03_vocal_traits_and_ct90/ct90_sensitivity/Table_S05_note_rate_sensitivity.csv,scenario=Source-file cluster bootstrap,estimate,-0.154,0.0005
+Table S3B,Table S3B: lower,03_vocal_traits_and_ct90/ct90_sensitivity/Table_S05_note_rate_sensitivity.csv,scenario=Source-file cluster bootstrap,lower,-0.299,0.0005
+Table S3B,Table S3B: upper,03_vocal_traits_and_ct90/ct90_sensitivity/Table_S05_note_rate_sensitivity.csv,scenario=Source-file cluster bootstrap,upper,-0.043,0.0005
+Table S3B,Table S3B: robustness_value,03_vocal_traits_and_ct90/ct90_sensitivity/Table_S05_note_rate_sensitivity.csv,scenario=Source-file cluster bootstrap,robustness_value,0.992,0.0005
+Table S3B,Table S3B: n_species,03_vocal_traits_and_ct90/ct90_sensitivity/Table_S05_note_rate_sensitivity.csv,scenario=Source-point x date cluster bootstrap,n_species,52,0
+Table S3B,Table S3B: estimate,03_vocal_traits_and_ct90/ct90_sensitivity/Table_S05_note_rate_sensitivity.csv,scenario=Source-point x date cluster bootstrap,estimate,-0.147,0.0005
+Table S3B,Table S3B: lower,03_vocal_traits_and_ct90/ct90_sensitivity/Table_S05_note_rate_sensitivity.csv,scenario=Source-point x date cluster bootstrap,lower,-0.29,0.0005
+Table S3B,Table S3B: upper,03_vocal_traits_and_ct90/ct90_sensitivity/Table_S05_note_rate_sensitivity.csv,scenario=Source-point x date cluster bootstrap,upper,0.021,0.0005
+Table S3B,Table S3B: robustness_value,03_vocal_traits_and_ct90/ct90_sensitivity/Table_S05_note_rate_sensitivity.csv,scenario=Source-point x date cluster bootstrap,robustness_value,0.972,0.0005
+Main 3.4,Main 3.4: median_likelihood_ratio,06_phylogeny_and_joint_choice/phylogenetic_fp_tc/fp_tc_joint_choice_model_likelihood_test_summary.csv,test=phylogeny_added_to_acoustic,median_likelihood_ratio,49.17,0.005
+Main 3.4,Main 3.4: median_likelihood_ratio,06_phylogeny_and_joint_choice/phylogenetic_fp_tc/fp_tc_joint_choice_model_likelihood_test_summary.csv,test=acoustics_added_to_phylogeny,median_likelihood_ratio,247.65,0.005

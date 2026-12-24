@@ -1,0 +1,7 @@
+manuscript_section,main_figures,supplementary_figures,supplementary_tables,numerical_outputs
+3.1 Validation and species-specific confidence calibration,2;3;4,S1;S2;S3,S2,outputs/results/01_validation_and_calibration;outputs/results/02_error_architecture
+3.2 Acoustic traits and CT90,5,S4;S5,S3A;S3B,outputs/results/03_vocal_traits_and_ct90;outputs/results/04_acoustic_space
+3.3 Acoustic and phylogenetic proximity,6,S6,S4A,outputs/results/05_acoustic_confusion/perch_fp_tc;outputs/results/06_phylogeny_and_joint_choice/phylogenetic_fp_tc
+3.4 Conditional-choice models,7,S7;S8,S4B,outputs/results/05_acoustic_confusion/raven_fp_tc;outputs/results/06_phylogeny_and_joint_choice
+3.5 Raven–Perch correspondence,,S9,S5A;S5B,outputs/results/07_interpretability_boundary
+Study design,1,,S1,data/04_study_design/sampling_points.csv
